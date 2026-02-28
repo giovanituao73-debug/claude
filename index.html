@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Lugar – Encontre o Imóvel Perfeito</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🏠</span>
+        <span class="logo__text">Meu<strong>Lugar</strong></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#buscar" class="nav__link">Buscar</a>
+        <a href="#categorias" class="nav__link">Categorias</a>
+        <a href="#como-funciona" class="nav__link">Como Funciona</a>
+        <a href="#depoimentos" class="nav__link">Depoimentos</a>
+        <a href="#contato" class="nav__link">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <a href="#" class="btn btn--ghost">Entrar</a>
+        <a href="#" class="btn btn--primary">Anunciar</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <p class="hero__badge">✨ +12.000 imóveis disponíveis</p>
+      <h1 class="hero__title">Encontre o seu<br /><span class="highlight">lugar perfeito</span></h1>
+      <p class="hero__subtitle">Aluguel e venda de imóveis em todo o Brasil. Apartamentos, casas, kitnets e muito mais.</p>
+
+      <!-- Search Box -->
+      <div class="search-box" id="buscar">
+        <div class="search-tabs">
+          <button class="search-tab active" data-tab="alugar">Alugar</button>
+          <button class="search-tab" data-tab="comprar">Comprar</button>
+          <button class="search-tab" data-tab="temporada">Temporada</button>
+        </div>
+        <div class="search-form">
+          <div class="search-field">
+            <label>📍 Localização</label>
+            <input type="text" placeholder="Cidade, bairro ou endereço..." />
+          </div>
+          <div class="search-field">
+            <label>🏠 Tipo</label>
+            <select>
+              <option value="">Todos os tipos</option>
+              <option>Apartamento</option>
+              <option>Casa</option>
+              <option>Kitnet / Studio</option>
+              <option>Cobertura</option>
+              <option>Comercial</option>
+              <option>Terreno</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>💰 Preço máximo</label>
+            <select>
+              <option value="">Qualquer valor</option>
+              <option>Até R$ 1.000</option>
+              <option>Até R$ 2.000</option>
+              <option>Até R$ 3.000</option>
+              <option>Até R$ 5.000</option>
+              <option>Até R$ 10.000</option>
+            </select>
+          </div>
+          <button class="btn btn--search">🔍 Buscar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll">
+      <span>Role para ver</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat-card">
+        <span class="stat-number" data-target="12000">0</span>
+        <span class="stat-label">Imóveis disponíveis</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="320">0</span>
+        <span class="stat-label">Cidades cobertas</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="48000">0</span>
+        <span class="stat-label">Clientes satisfeitos</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="98">0</span>
+        <span class="stat-label">% de aprovação</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORIAS ============ -->
+  <section class="section categorias" id="categorias">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Explore por tipo</p>
+        <h2 class="section__title">Categorias de imóveis</h2>
+      </div>
+      <div class="categorias__grid">
+        <a href="#" class="categoria-card" style="--color: #6C63FF">
+          <div class="categoria-icon">🏢</div>
+          <h3>Apartamento</h3>
+          <p>3.200 disponíveis</p>
+        </a>
+        <a href="#" class="categoria-card" style="--color: #FF6B6B">
+          <div class="categoria-icon">🏡</div>
+          <h3>Casa</h3>
+          <p>4.800 disponíveis</p>
+        </a>
+        <a href="#" class="categoria-card" style="--color: #FFD93D">
+          <div class="categoria-icon">🛏️</div>
+          <h3>Kitnet / Studio</h3>
+          <p>1.500 disponíveis</p>
+        </a>
+        <a href="#" class="categoria-card" style="--color: #6BCB77">
+          <div class="categoria-icon">🏙️</div>
+          <h3>Cobertura</h3>
+          <p>480 disponíveis</p>
+        </a>
+        <a href="#" class="categoria-card" style="--color: #4D96FF">
+          <div class="categoria-icon">🏪</div>
+          <h3>Comercial</h3>
+          <p>920 disponíveis</p>
+        </a>
+        <a href="#" class="categoria-card" style="--color: #FF9F43">
+          <div class="categoria-icon">🌿</div>
+          <h3>Terreno</h3>
+          <p>600 disponíveis</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMÓVEIS EM DESTAQUE ============ -->
+  <section class="section imoveis" id="imoveis">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Seleção especial</p>
+        <h2 class="section__title">Imóveis em destaque</h2>
+        <a href="#" class="section__link">Ver todos →</a>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="todos">Todos</button>
+        <button class="filter-tab" data-filter="aluguel">Aluguel</button>
+        <button class="filter-tab" data-filter="venda">Venda</button>
+        <button class="filter-tab" data-filter="temporada">Temporada</button>
+      </div>
+
+      <div class="imoveis__grid" id="imoveis-grid">
+
+        <div class="imovel-card" data-type="aluguel">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#667eea,#764ba2)">
+            <span class="imovel-badge imovel-badge--aluguel">Aluguel</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 8 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 2.800<small>/mês</small></div>
+            <h3 class="imovel-card__title">Apartamento moderno com vista</h3>
+            <p class="imovel-card__location">📍 Pinheiros, São Paulo – SP</p>
+            <div class="imovel-card__features">
+              <span>🛏 3 quartos</span>
+              <span>🚿 2 banheiros</span>
+              <span>📐 85 m²</span>
+              <span>🚗 1 vaga</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="imovel-card" data-type="venda">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#f093fb,#f5576c)">
+            <span class="imovel-badge imovel-badge--venda">Venda</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 12 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 650.000</div>
+            <h3 class="imovel-card__title">Casa com jardim e piscina</h3>
+            <p class="imovel-card__location">📍 Vila Madalena, São Paulo – SP</p>
+            <div class="imovel-card__features">
+              <span>🛏 4 quartos</span>
+              <span>🚿 3 banheiros</span>
+              <span>📐 220 m²</span>
+              <span>🚗 2 vagas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="imovel-card" data-type="aluguel">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#4facfe,#00f2fe)">
+            <span class="imovel-badge imovel-badge--aluguel">Aluguel</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 6 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 1.200<small>/mês</small></div>
+            <h3 class="imovel-card__title">Studio charmoso no centro</h3>
+            <p class="imovel-card__location">📍 Centro, Curitiba – PR</p>
+            <div class="imovel-card__features">
+              <span>🛏 1 quarto</span>
+              <span>🚿 1 banheiro</span>
+              <span>📐 35 m²</span>
+              <span>🚗 0 vagas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="imovel-card" data-type="temporada">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#43e97b,#38f9d7)">
+            <span class="imovel-badge imovel-badge--temporada">Temporada</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 15 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 450<small>/noite</small></div>
+            <h3 class="imovel-card__title">Casa de praia com varanda</h3>
+            <p class="imovel-card__location">📍 Jurerê Internacional, Florianópolis – SC</p>
+            <div class="imovel-card__features">
+              <span>🛏 5 quartos</span>
+              <span>🚿 4 banheiros</span>
+              <span>📐 300 m²</span>
+              <span>🌊 Beira-mar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="imovel-card" data-type="venda">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#fa709a,#fee140)">
+            <span class="imovel-badge imovel-badge--venda">Venda</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 10 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 280.000</div>
+            <h3 class="imovel-card__title">Apartamento compacto novo</h3>
+            <p class="imovel-card__location">📍 Boa Viagem, Recife – PE</p>
+            <div class="imovel-card__features">
+              <span>🛏 2 quartos</span>
+              <span>🚿 1 banheiro</span>
+              <span>📐 55 m²</span>
+              <span>🚗 1 vaga</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="imovel-card" data-type="aluguel">
+          <div class="imovel-card__img" style="background: linear-gradient(135deg,#a18cd1,#fbc2eb)">
+            <span class="imovel-badge imovel-badge--aluguel">Aluguel</span>
+            <button class="imovel-fav" aria-label="Favoritar">♡</button>
+            <div class="imovel-card__img-overlay">
+              <span class="imovel-photos">📷 9 fotos</span>
+            </div>
+          </div>
+          <div class="imovel-card__body">
+            <div class="imovel-card__price">R$ 3.500<small>/mês</small></div>
+            <h3 class="imovel-card__title">Cobertura duplex com terraço</h3>
+            <p class="imovel-card__location">📍 Barra da Tijuca, Rio de Janeiro – RJ</p>
+            <div class="imovel-card__features">
+              <span>🛏 3 quartos</span>
+              <span>🚿 3 banheiros</span>
+              <span>📐 130 m²</span>
+              <span>🚗 2 vagas</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="section como-funciona" id="como-funciona">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">Simples e rápido</p>
+        <h2 class="section__title">Como funciona</h2>
+      </div>
+      <div class="steps__grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">🔍</div>
+          <h3>Busque</h3>
+          <p>Use nossa busca avançada para encontrar imóveis por localização, tipo, preço e características desejadas.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">📋</div>
+          <h3>Compare</h3>
+          <p>Analise detalhes, fotos, localização no mapa e tire suas dúvidas diretamente com o proprietário ou corretor.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">🤝</div>
+          <h3>Negocie</h3>
+          <p>Entre em contato pelo chat ou telefone, agende visitas e negocie as melhores condições para você.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-icon">🏠</div>
+          <h3>Mude-se!</h3>
+          <p>Assine o contrato com segurança e praticidade. Estamos aqui para te ajudar durante todo o processo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ANUNCIAR ============ -->
+  <section class="cta-section">
+    <div class="container cta-section__inner">
+      <div class="cta-section__text">
+        <p class="section__label" style="color:#a5b4fc">Para proprietários</p>
+        <h2>Anuncie seu imóvel<br />gratuitamente</h2>
+        <p>Alcance milhares de compradores e locatários. Cadastre seu imóvel em minutos e comece a receber contatos hoje mesmo.</p>
+        <ul class="cta-benefits">
+          <li>✅ Anúncio gratuito</li>
+          <li>✅ Visibilidade para +40.000 usuários</li>
+          <li>✅ Chat direto com interessados</li>
+          <li>✅ Painel de gestão completo</li>
+        </ul>
+        <a href="#" class="btn btn--white">Anunciar agora →</a>
+      </div>
+      <div class="cta-section__visual">
+        <div class="cta-mockup">
+          <div class="cta-mockup__bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="cta-mockup__content">
+            <div class="mockup-stat">
+              <strong>247</strong>
+              <span>Visualizações</span>
+            </div>
+            <div class="mockup-stat">
+              <strong>18</strong>
+              <span>Contatos</span>
+            </div>
+            <div class="mockup-stat">
+              <strong>5 ⭐</strong>
+              <span>Avaliação</span>
+            </div>
+          </div>
+          <div class="mockup-graph">
+            <div class="graph-bar" style="height:40%"></div>
+            <div class="graph-bar" style="height:70%"></div>
+            <div class="graph-bar" style="height:55%"></div>
+            <div class="graph-bar" style="height:85%"></div>
+            <div class="graph-bar" style="height:65%"></div>
+            <div class="graph-bar" style="height:90%"></div>
+            <div class="graph-bar" style="height:75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="section depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">O que dizem</p>
+        <h2 class="section__title">Depoimentos de clientes</h2>
+      </div>
+      <div class="depoimentos__grid">
+
+        <div class="depoimento-card">
+          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Encontrei meu apartamento dos sonhos em menos de uma semana! O site é muito fácil de usar e o suporte foi incrível."</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar" style="background: linear-gradient(135deg,#667eea,#764ba2)">AS</div>
+            <div>
+              <strong>Ana Silva</strong>
+              <span>São Paulo, SP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card">
+          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Anunciei meu imóvel e recebi 15 contatos em 3 dias! Vendeu rápido e pelo preço que eu queria. Super recomendo!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar" style="background: linear-gradient(135deg,#f093fb,#f5576c)">RC</div>
+            <div>
+              <strong>Ricardo Costa</strong>
+              <span>Curitiba, PR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento-card">
+          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Mudei para outra cidade e o Meu Lugar me ajudou a encontrar um ótimo apartamento sem nem precisar sair de casa."</p>
+          <div class="depoimento-autor">
+            <div class="autor-avatar" style="background: linear-gradient(135deg,#43e97b,#38f9d7)">MO</div>
+            <div>
+              <strong>Mariana Oliveira</strong>
+              <span>Rio de Janeiro, RJ</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div class="newsletter__text">
+        <h2>Receba alertas de novos imóveis</h2>
+        <p>Cadastre seu e-mail e seja o primeiro a saber quando surgirem imóveis do seu perfil.</p>
+      </div>
+      <form class="newsletter__form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="Seu melhor e-mail..." required />
+        <button type="submit" class="btn btn--primary">Quero receber!</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--white">
+          <span class="logo__icon">🏠</span>
+          <span class="logo__text">Meu<strong>Lugar</strong></span>
+        </a>
+        <p>A maior plataforma de imóveis do Brasil. Conectamos pessoas a lares com tecnologia e cuidado.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👍</a>
+          <a href="#" aria-label="Twitter/X">🐦</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Para você</h4>
+        <ul>
+          <li><a href="#">Buscar imóveis</a></li>
+          <li><a href="#">Apartamentos</a></li>
+          <li><a href="#">Casas</a></li>
+          <li><a href="#">Temporada</a></li>
+          <li><a href="#">Imóveis comerciais</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Para proprietários</h4>
+        <ul>
+          <li><a href="#">Anunciar imóvel</a></li>
+          <li><a href="#">Planos e preços</a></li>
+          <li><a href="#">Painel do proprietário</a></li>
+          <li><a href="#">Avaliação do imóvel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Carreiras</a></li>
+          <li><a href="#">Imprensa</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Suporte</h4>
+        <ul>
+          <li><a href="#">Central de ajuda</a></li>
+          <li><a href="#">Privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Segurança</a></li>
+        </ul>
+        <div class="footer__contact">
+          <p>📞 0800 123 4567</p>
+          <p>✉️ contato@melugar.com.br</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2024 MeuLugar. Todos os direitos reservados.</p>
+        <p>Feito com ❤️ no Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
